@@ -1,16 +1,92 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Privacy Policy | Ultran Tools</title><style>
-body{margin:0;background:#f4f0e7;color:#25231f;font:16px/1.7 system-ui,Arial,sans-serif}main{max-width:850px;margin:auto;padding:42px 22px}a{color:#8b6726}h1,h2{color:#28251f}h1{font-size:2.5rem}.notice{padding:16px;background:#fff4d9;border-left:4px solid #c69b45;border-radius:8px}li{margin:8px 0}footer{margin-top:40px;color:#68645c}
-</style></head><body><main><p><a href="index.html">← Ultran Tools</a></p><h1>Privacy Policy</h1><p><strong>Last updated:</strong> 16 December 2026</p>
-<div class="notice"><strong>Publisher review required:</strong> This draft must be checked against the final app build, SDK versions, permissions and Google Play Data safety answers before publication. Do not publish statements that are not true of the released app.</div>
-<p>Ultran Tools (“the App”) is published by Ultran Studios (“we”, “us” or “our”). This policy explains how information may be handled when you use the App.</p>
-<h2>1. Information processed by the App</h2><p>Many utility functions are designed to run on your device. Text, images, files or other inputs that you enter into an offline tool are processed locally where the feature is implemented for on-device use. Do not assume every feature is offline: features that connect to an online service may transmit the information needed to provide that feature.</p><p>The App may process technical information such as app version, device and operating-system information, diagnostic events, performance information and advertising identifiers, depending on the SDKs and services enabled in the released build.</p>
-<h2>2. Advertising and third-party services</h2><p>The App uses Google AdMob advertising services. Google and its advertising partners may collect or receive information such as advertising identifiers, IP address, app interactions, diagnostic information and device information to provide, measure, limit or personalize ads, subject to your device settings, consent choices and applicable law.</p><p>Learn more in <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a> and <a href="https://support.google.com/admob/answer/6128543">Google’s information about how AdMob uses data</a>. The exact data practices depend on the SDK configuration and consent implementation in the published app.</p>
-<h2>3. Permissions</h2><p>The App may request device permissions only when needed for a feature (for example, selecting or saving a file). Permission use must be reviewed against the final app build. You can manage permissions in your Android settings.</p>
-<h2>4. Data sharing</h2><p>We do not sell your personal information. Information may be processed by service providers that support app functionality, analytics, crash reporting or advertising, if those services are included in the released build. Their processing is governed by their own privacy terms.</p>
-<h2>5. Data retention and security</h2><p>Information processed locally may remain on your device until you remove it or clear the App's data. Data handled by third-party services is retained according to their policies and settings. We use reasonable measures appropriate to the app, but no method of storage or transmission is completely secure.</p>
-<h2>6. Children</h2><p>The App is not specifically directed to children. If the intended audience or Google Play target-audience selection includes children, the app and advertising configuration must be reviewed and updated to comply with applicable requirements before release.</p>
-<h2>7. Your choices</h2><p>You can manage Android app permissions, reset or delete locally stored app data through device settings, and use available device or Google advertising privacy controls. Some features may not work if required permissions are denied.</p>
-<h2>8. Changes to this policy</h2><p>We may update this policy when the App, its services or legal requirements change. The “Last updated” date above will be revised when changes are made.</p>
-<h2>9. Contact</h2><p>For privacy questions, contact <a href="mailto:alexpandian0527@gmail.com">alexpandian0527@gmail.com</a>.</p>
-<footer>© 2026 Ultran Studios · <a href="index.html">App information</a></footer></main></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Ultran Tools</title>
+  <meta name="description" content="Privacy Policy for Ultran Tools (com.ultrantools.app) by Ultran Studios. Learn how offline processing, permissions, and Google AdMob ads work." />
+  <link rel="canonical" href="https://alexpandian1206.github.io/alex-official/ultran-tools/privacy-policy.html" />
+  <link rel="icon" type="image/png" href="./assets/ultran-tools-icon.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="./">
+        <img src="./assets/ultran-tools-icon.png" alt="Ultran Tools Logo" />
+        <span>Ultran Tools</span>
+      </a>
+      <nav class="nav">
+        <a href="./">Home</a>
+        <a href="./about.html">About</a>
+        <a class="active" href="./privacy-policy.html">Privacy</a>
+        <a href="./terms.html">Terms</a>
+        <a href="./data-deletion.html">Data Deletion</a>
+        <a href="./contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="doc-card">
+      <span class="pill">EFFECTIVE DATE: DECEMBER 17, 2026</span>
+      <h1>Privacy Policy for Ultran Tools</h1>
+      <p class="lead">
+        Ultran Studios built <strong>Ultran Tools</strong> (<code>com.ultrantools.app</code>) as an ad-supported utility application with an offline-first architecture. This Privacy Policy explains how information is handled when you use the app.
+      </p>
+
+      <h2>1. No User Accounts &amp; On-Device Processing</h2>
+      <ul>
+        <li><strong>No Login Required:</strong> Ultran Tools does not require registration, accounts, passwords, or cloud profiles.</li>
+        <li><strong>Local Tool Execution:</strong> Text, encoding, math, unit conversions, SEO generation, color tools, PDF/ZIP/image processing, and calculators execute directly on your Android device. Ultran Studios does not upload your tool inputs or files to our own servers.</li>
+        <li><strong>Sensitive Tool Exclusion:</strong> Passwords, cryptographic keys, secrets, personal health values, and finance inputs are excluded from local history storage and are never logged.</li>
+        <li><strong>Local Preferences &amp; History:</strong> Favorites, recent tools, theme choice, and optional non-sensitive history are stored locally on your device using Android Room and DataStore. You can clear them anytime inside Settings.</li>
+      </ul>
+
+      <h2>2. Permissions Used by Optional Tools</h2>
+      <ul>
+        <li><strong>Camera (<code>android.permission.CAMERA</code>):</strong> Requested only when you explicitly tap <em>Scan Camera</em> in QR/Barcode scanner or image capture tools. Gallery selection works via Android Photo Picker without camera permission.</li>
+        <li><strong>Approximate Location (<code>android.permission.ACCESS_COARSE_LOCATION</code>):</strong> Requested only if you explicitly tap <em>Read GPS</em> in GPS Coordinate Viewer or Sunrise/Sunset Estimator. Manual coordinate entry always works without location permission.</li>
+        <li><strong>Files &amp; Photos:</strong> Accessed strictly through user-initiated Android Photo Picker and Storage Access Framework (SAF). We do not request broad background storage access.</li>
+      </ul>
+
+      <h2>3. Advertising (Google AdMob &amp; User Messaging Platform)</h2>
+      <p>
+        Ultran Tools uses <strong>Google Mobile Ads (AdMob)</strong> to keep all 619 tools free to access without subscriptions. Where required (such as EEA/UK regions), Google's User Messaging Platform (UMP) asks for your consent preferences before requesting personalized ads, and you can review or update privacy choices inside the app Settings.
+      </p>
+      <p>
+        Google Mobile Ads SDK may automatically collect and transmit device information to Google and its advertising partners for ad delivery, measurement, and fraud prevention, including:
+      </p>
+      <ul>
+        <li>Advertising ID (<code>AD_ID</code>) and Android App Set ID</li>
+        <li>Approximate IP-derived location</li>
+        <li>Ad interactions, impressions, and SDK diagnostic/crash logs</li>
+      </ul>
+      <p>
+        Learn how Google uses information from apps using its services at <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google Privacy &amp; Partner Sites Policy</a>.
+      </p>
+
+      <h2>4. Children's Privacy</h2>
+      <p>
+        Ultran Tools is designed for general audiences ages 13 and older and is not directed at children under 13. We do not knowingly collect personal information from children.
+      </p>
+
+      <h2>5. Changes &amp; Contact</h2>
+      <p>
+        We may update this Privacy Policy alongside new releases. For questions, contact Ultran Studios at <a href="mailto:alexpandian0527@gmail.com">alexpandian0527@gmail.com</a> or visit <a href="./data-deletion.html">Data Deletion Instructions</a>.
+      </p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-links">
+      <a href="./">Ultran Tools Home</a>
+      <a href="./terms.html">Terms</a>
+      <a href="./data-deletion.html">Data Deletion</a>
+      <a href="./about.html">About</a>
+      <a href="./contact.html">Contact</a>
+    </div>
+    <div>© 2026 Ultran Studios • alexpandian0527@gmail.com</div>
+  </footer>
+</body>
+</html>
